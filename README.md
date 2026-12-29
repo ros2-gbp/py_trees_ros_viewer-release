@@ -1,3 +1,26 @@
+## py_trees_ros_viewer (rolling) - 0.3.1-1
+
+The packages in the `py_trees_ros_viewer` repository were released into the `rolling` distro by running `/usr/bin/bloom-release -e --rosdistro rolling py_trees_ros_viewer` on `Tue, 29 Dec 2026 16:12:24 -0000`
+
+The `py_trees_ros_viewer` package was released.
+
+Version of package(s) in repository `py_trees_ros_viewer`:
+
+- upstream repository: https://github.com/splintered-reality/py_trees_ros_viewer
+- release repository: https://github.com/ros2-gbp/py_trees_ros_viewer-release.git
+- rosdistro version: `0.3.0-1`
+- old version: `0.3.0-1`
+- new version: `0.3.1-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## py_trees_ros_viewer (lyrical) - 0.3.1-1
 
 The packages in the `py_trees_ros_viewer` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release -e --rosdistro lyrical py_trees_ros_viewer` on `Tue, 29 Dec 2026 16:11:36 -0000`
